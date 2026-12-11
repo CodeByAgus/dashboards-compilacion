@@ -1,44 +1,48 @@
-# Proyectos Power BI
+# De gráfico a decisión: fundamentos de diseño de dashboards en Power BI
 
+Un dashboard no es una colección de gráficos: es una respuesta a una pregunta. En este repo junto los **fundamentos de diseño** que uso para armar y revisar dashboards, y los aplico a **mis propios reportes** de Power BI con un antes y un después.
 
-Conjunto de dashboards realizados con fines de afianzar y demostrar habilidades clave en **Power BI**.
+<p align="center">
+  <img src="casos/ventas-tech/antes-anotado.png" width="48%" alt="Ventas Tech antes, con problemas marcados">
+  &nbsp;
+  <img src="casos/ventas-tech/boceto-despues.png" width="48%" alt="Ventas Tech, boceto del rediseño">
+</p>
+<p align="center"><sub>Caso Ventas Tech: diagnóstico del original (izquierda) y boceto del rediseño (derecha).</sub></p>
 
-Este repositorio contiene **4 dashboards** independientes, cada uno enfocado en practicar diferentes aspectos de Power BI (ventas, finanzas,productividad,).  
+## Fundamentos
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="Ventas%20Tech/Ventastech.png" width="320px"><br/>
-      <b>Ventas Tech</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="Productividad/Productividad.png" width="320px"><br/>
-      <b>Productividad</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="Resumen%20Financiero/Resumen%20financiero.png" width="320px"><br/>
-      <b>Resumen Financiero</b>
-    </td>
-    <td align="center" width="25%">
-      <img src="Bancario/Analisis%20Bancario.png" width="320px"><br/>
-      <b>Análisis Bancario</b>
-    </td>
-  </tr>
-</table>
+| # | Fundamento | En una línea |
+|---|---|---|
+| 1 | [Propósito](fundamentos/01-proposito.md) | Una pregunta por dashboard, para un público concreto. |
+| 2 | [Jerarquía](fundamentos/02-jerarquia.md) | Lo importante arriba a la izquierda; tamaño = importancia. |
+| 3 | [Elegir el visual](fundamentos/03-elegir-el-visual.md) | Primero la relación que quiero mostrar, después el gráfico. |
+| 4 | [Color](fundamentos/04-color.md) | Un color principal, un acento y grises. El color tiene que significar algo. |
+| 5 | [Texto y números](fundamentos/05-texto-y-numeros.md) | Títulos que cuentan el hallazgo, formatos limpios. |
+| 6 | [Interacción](fundamentos/06-interaccion.md) | Filtros, drill y tooltips para sacar el detalle de la pantalla. |
 
-## ✨ Habilidades desarrolladas
+Para revisar cualquier dashboard: [**checklist de 15 preguntas**](checklist.md).
 
-- **Power BI** 
-- **Power Query** 
-- **DAX** 
-- **Modelado de datos** 
-- **Limpieza y preparación de datos** 
+## Casos
 
+| Caso | Pregunta | Estado |
+|---|---|---|
+| [Ventas Tech](casos/ventas-tech/) | ¿Qué marcas y meses explican la facturación? | Diagnóstico y boceto listos |
+| [Productividad](casos/productividad/) | ¿Dónde se pierden horas productivas y por qué? | Próximamente |
+| [Resumen Financiero](casos/resumen-financiero/) | ¿Qué regiones, equipos y clientes generan las ventas? | Próximamente |
+| [Análisis Bancario](casos/bancario/) | ¿Qué bancos y meses explican la utilidad? | Próximamente |
 
-## 📸 Dashboards incluidos
+## Tema de Power BI
 
-Cada dashboard tiene su propia carpeta dedicada con todo lo necesario para entender y reproducirlo:
+[`tema/tema-dashboards.json`](tema/) aplica la paleta y el estilo de los rediseños en un paso.
 
-- **Datos originales** → Archivos fuente (CSV, Excel, etc.) usados para la carga.
-- **Archivo Power BI (.pbix)** → El reporte completo.
-- **README.md específico** → Documentacion detallada del proceso realizado en cada uno.
+## Estructura
+
+```
+fundamentos/   guías de diseño, una por tema
+casos/         un dashboard por carpeta: .pbix, datos, antes, después y diagnóstico
+tema/          tema JSON de Power BI
+checklist.md   revisión rápida
+```
+
+**Herramientas:** Power BI Desktop · Power Query · DAX · Excel
+**Autoría:** [CodeByAgus](https://github.com/CodeByAgus)

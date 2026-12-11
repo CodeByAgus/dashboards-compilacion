@@ -41,7 +41,6 @@ Gráfico de barras horizontales agrupadas que muestra la distribución de horas 
 | Francia        | 3,6 mil           | 1,2 mil              |
 | Brasil         | 3,6 mil           | 1,0 mil              |
 
-<<<<<<< HEAD
 #### 2. Distribución de Horas Productivas y No Productivas
 
 Gráfico de dona que representa la proporción global entre horas productivas y no productivas:
